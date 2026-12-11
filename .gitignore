@@ -1,0 +1,9 @@
+# Build output
+build/
+*.log
+
+# macOS
+.DS_Store
+
+# Python (icon script)
+__pycache__/
