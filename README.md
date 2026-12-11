@@ -55,7 +55,7 @@ Flickerless is built from source. It needs only Apple's free Command Line Tools,
    ./build.sh install
    ```
 
-The app appears in the menu bar (the lens icon) and opens its settings window. When it starts at login it stays quietly in the menu bar; pick **Open Flickerless…** from the menu-bar icon to see the window.
+The app appears in the menu bar (the webcam icon) and opens its settings window. When it starts at login it stays quietly in the menu bar; pick **Open Flickerless…** from the menu-bar icon to see the window.
 
 To build without installing, run `./build.sh`; the app is written to `build/Flickerless.app`.
 
